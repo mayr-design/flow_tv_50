@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Flow TV</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Flow TV</h1>
+
+  <div class="grid">
+
+    <!-- INSTAGRAM EMBED -->
+    <div class="card">
+      <blockquote 
+        class="instagram-media"
+        data-instgrm-permalink="https://www.instagram.com/p/POST_URL_HERE/"
+        data-instgrm-version="14"
+        style="width:100%;">
+      </blockquote>
+    </div>
+
+    <!-- X EMBED -->
+    <div class="card">
+      <blockquote class="twitter-tweet">
+        <a href="https://twitter.com/TWITTER_URL_HERE"></a>
+      </blockquote>
+    </div>
+
+  </div>
+
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <script async src="https://platform.twitter.com/widgets.js"></script>
+
+</body>
+</html>
